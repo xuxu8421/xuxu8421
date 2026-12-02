@@ -1,4 +1,4 @@
-# Sizhang Xu · 徐思张
+# Sizhang Xu ·
 
 I'm a **Master of Science in Technology Innovation student at the University of Washington**, based in the Seattle area. I build software for AI evaluation, research workflows, and interactive products.
 
