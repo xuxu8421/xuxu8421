@@ -2,7 +2,7 @@
 
 I'm a **Master of Science in Technology Innovation student at the University of Washington**, based in the Seattle area. I build software for AI evaluation, research workflows, and interactive products.
 
-My experience includes a Python/LangGraph evaluation prototype at **ByteDance Seed** and AI writing workflows and regression tests at **Sohu**. I'm seeking **Summer 2027 internships in software engineering and AI product development**.
+My experience includes a Python/LangGraph evaluation prototype at **ByteDance Seed** and AI writing workflows and regression tests at **Sohu**. 
 
 [Portfolio](https://xuxu8421.github.io/) · [Product work](https://xuxu8421.github.io/?focus=product)
 
