@@ -4,6 +4,8 @@ I'm a dual master's student at **UW and Tsinghua** through GIX. I started in ind
 
 At **ByteDance Seed**, I built a Python and LangGraph prototype to help researchers decide what data to train on next. At **Sohu**, I designed a topic map so writers could rearrange ideas before the model wrote a draft.
 
+At [FacePhys](https://xuxu8421.github.io/facephys.html#competition), I led user testing for a camera-based pulse app. The team later placed [**3rd**](https://www.tsinghua.edu.cn/info/1177/123333.htm) among [206 seed entries](https://www.tsinghua.edu.cn/xtw/info/1014/1112.htm) in Tsinghua’s Kunshan Cup Entrepreneurship Competition.
+
 [Portfolio](https://xuxu8421.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sizhang-xu-22938a28b/) &nbsp; · &nbsp; [Playground](https://xuxu8421.github.io/#playground) &nbsp; · &nbsp; [Source code](https://github.com/xuxu8421?tab=repositories)
 
 ### Selected work
