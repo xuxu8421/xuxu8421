@@ -4,7 +4,7 @@
 
 ### Open source
 
-<a href="https://github.com/xuxu8421/roomfold"><img src="assets/roomfold.jpg" width="49%" alt="Roomfold · A furnished room and its 3D catalog"></a> <a href="https://github.com/xuxu8421/last-summer"><img src="assets/last-summer.jpg" width="49%" alt="Last Summer · A conversation with June at the coast"></a>
+<a href="https://github.com/xuxu8421/roomfold"><img src="assets/roomfold.jpg" width="49%" alt="Roomfold · A furnished room and its 3D catalog"></a> <a href="https://github.com/xuxu8421/last-summer"><img src="assets/last-summer-scene.jpg" width="49%" alt="Last Summer · A conversation with June at the coast"></a>
 
 **[Roomfold](https://github.com/xuxu8421/roomfold)** · Try a sofa in your room and check if you can still get to the door. [Offline planner ↗](https://github.com/xuxu8421/roomfold/releases/latest)
 
