@@ -1,19 +1,21 @@
-# Sizhang Xu ·
+[![Hi, I'm Kelvin. AI product management and data science. Open my portfolio.](assets/kelvin.jpg)](https://xuxu8421.github.io/)
 
-I'm a **Master of Science in Technology Innovation student at the University of Washington**, based in the Seattle area. I build software for AI evaluation, research workflows, and interactive products.
+I'm a dual master's student at **UW and Tsinghua** through GIX. I started in industrial design and now prototype AI products in Python.
 
-My experience includes a Python/LangGraph evaluation prototype at **ByteDance Seed** and AI writing workflows and regression tests at **Sohu**. 
+At **ByteDance Seed**, I built a Python and LangGraph prototype to help researchers decide what data to train on next. At **Sohu**, I designed a topic map so writers could rearrange ideas before the model wrote a draft.
 
-[Portfolio](https://xuxu8421.github.io/) · [Product work](https://xuxu8421.github.io/?focus=product)
+[Portfolio](https://xuxu8421.github.io/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sizhang-xu-22938a28b/) &nbsp; · &nbsp; [Playground](https://xuxu8421.github.io/#playground) &nbsp; · &nbsp; [Source code](https://github.com/xuxu8421?tab=repositories)
 
-## Selected projects
+### Selected work
 
-- **[Alpha-TradingAgents](https://github.com/xuxu8421/alpha-trading-agents)** — Extended [TradingAgents](https://github.com/TauricResearch/TradingAgents) with A-share data adapters, retry handling, policy-analysis and report-writer nodes, and structured PDF reports. The multi-agent debate framework comes from the upstream project.
-- **[Financial Fables](https://github.com/xuxu8421/financial-fables)** — A 15-story JavaScript learning app with persistent reading state, keyboard navigation, accessible quiz feedback, and responsive media. [Try the app](https://xuxu8421.github.io/financial-fables/).
+<p>
+  <a href="https://xuxu8421.github.io/focusbot.html"><img src="assets/focusbot.jpg" width="32%" alt="Focusbot · Read our UbiComp 2026 study"></a>
+  <a href="https://xuxu8421.github.io/osa.html"><img src="assets/osa.jpg" width="32%" alt="DeepDream · Replay a simulated sleep research session"></a>
+  <a href="https://xuxu8421.github.io/structgraph.html"><img src="assets/structgraph.jpg" width="32%" alt="StructGraph · Compare 180 AI topic maps"></a>
+</p>
 
-## More engineering work
+**[Focusbot](https://xuxu8421.github.io/focusbot.html)** · We built a desk companion that types along with you. Five programmers with ADHD tried it at their own desks. [UbiComp ’26 paper](https://xuxu8421.github.io/assets/in-sync-with-me.pdf)
 
-- **[Real-Time Sleep Research Platform](https://xuxu8421.github.io/osa.html)** — Python audio/inference pipeline and a Vue/FastAPI interface for device controls, runtime state, and session review. Research prototype; public case study, private source.
-- **[StructGraph](https://xuxu8421.github.io/structgraph.html)** — Resumable LLM experiments across 30 topics and 180 outputs, examining the tradeoff between novelty and readability. Public case study with aggregate results.
+**[DeepDream](https://xuxu8421.github.io/osa.html)** · I built a Python console for our sleep apnea research with Beijing Tsinghua Changgung Hospital. Our earbud project was one of eight finalists in the technology transfer track of Tsinghua’s medical engineering competition.
 
-**Tools I use:** Python, JavaScript, LangGraph, FastAPI, Vue, pandas, Git, and Figma.
+**[StructGraph](https://xuxu8421.github.io/structgraph.html)** · I tested two ways to generate topic maps. On 18 of 30 topics, the model rated the branching maps more original but harder to read. [Scores by metric](https://xuxu8421.github.io/assets/structgraph-scores.csv)
